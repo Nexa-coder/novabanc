@@ -1,0 +1,1050 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NovaBanc — Banking Built for You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LANDING PAGE (shown when not logged in) -->
+<div id="landingPage" class="landing-page">
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">Nova<span>Banc</span></div>
+  <ul class="nav-links">
+    <li><a href="#features">Features</a></li>
+    <li><a href="#accounts">Accounts</a></li>
+    <li><a href="#security">Security</a></li>
+    <li><a href="#testimonials">Reviews</a></li>
+  </ul>
+  <div class="nav-cta">
+    <a href="#" class="btn-ghost" onclick="openLoginModal(event)">Log In</a>
+    <a href="#" class="btn-primary" onclick="openSignupModal(event)">Open Account</a>
+  </div>
+  <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#features" onclick="closeMenu()">Features</a>
+  <a href="#accounts" onclick="closeMenu()">Accounts</a>
+  <a href="#security" onclick="closeMenu()">Security</a>
+  <a href="#testimonials" onclick="closeMenu()">Reviews</a>
+  <a href="#" class="btn-ghost" style="text-align:center;padding:0.65rem;" onclick="openLoginModal(event)">Log In</a>
+  <a href="#" class="btn-primary" onclick="openSignupModal(event)">Open Account</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-glow"></div>
+  <div class="hero-glow2"></div>
+  <div class="hero-inner">
+    <div class="hero-text">
+      <div class="hero-tag">Trusted by 2 million+ customers</div>
+      <h1 class="hero-title">
+        Banking that <em>moves</em><br>with your life
+      </h1>
+      <p class="hero-sub">
+        Smarter savings, instant transfers, and a credit card that earns for you — all in one beautifully simple account.
+      </p>
+      <div class="hero-actions">
+        <a href="#" class="btn-hero" onclick="openSignupModal(event)">Open Free Account</a>
+        <a href="#features" class="btn-outline-hero">See Features →</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <div class="stat-num">₹0</div>
+          <div class="stat-label">Monthly fee</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">7.5%</div>
+          <div class="stat-label">Savings rate</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">2M+</div>
+          <div class="stat-label">Happy customers</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="card-mock">
+        <div class="card-chip"></div>
+        <div class="card-number">4821 •••• •••• 7403</div>
+        <div class="card-footer">
+          <div>
+            <div class="card-holder">Card Holder</div>
+            <div class="card-name">AMAN KUMAR</div>
+          </div>
+          <div class="card-logo">Nova<span style="color:var(--gold)">Banc</span></div>
+        </div>
+      </div>
+      <div class="balance-widget">
+        <div class="balance-label">Total Balance</div>
+        <div class="balance-amount">₹1,84,320</div>
+        <div class="balance-change">↑ +₹4,210 this month</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section id="features">
+  <div class="container">
+    <div class="features-header">
+      <div class="section-tag">What we offer</div>
+      <h2 class="section-title">Everything you need,<br>nothing you don't</h2>
+      <p class="section-sub">Purpose-built features that make managing money feel effortless every single day.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">⚡</div>
+        <h3>Instant Transfers</h3>
+        <p>Send money to anyone in seconds via UPI, NEFT, or IMPS — with zero transfer fees on the first 30 transactions per month.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">📈</div>
+        <h3>Smart Savings Pots</h3>
+        <p>Set goals, lock money away, and watch interest compound automatically. Up to 7.5% p.a. on savings deposits.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🔔</div>
+        <h3>Real-Time Alerts</h3>
+        <p>Get notified the instant anything happens to your money — every debit, credit, and low-balance warning.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">💳</div>
+        <h3>Rewards Credit Card</h3>
+        <p>Earn 5% cashback on groceries and fuel, 2% on everything else. No annual fee for the first year.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">📊</div>
+        <h3>Spending Insights</h3>
+        <p>AI-powered breakdowns show exactly where your money goes each month — with personalised tips to save more.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🌍</div>
+        <h3>Global Payments</h3>
+        <p>Pay in 150+ currencies at real exchange rates. No hidden markup, no surprise fees when you travel or shop abroad.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ACCOUNTS -->
+<section id="accounts">
+  <div class="container">
+    <div class="accounts-inner">
+      <div class="accounts-visual">
+        <div class="account-row">
+          <div class="acc-icon savings">🪴</div>
+          <div class="acc-info">
+            <div class="acc-name">Savings Account</div>
+            <div class="acc-desc">High-yield, zero lock-in</div>
+          </div>
+          <div class="acc-rate">7.5% p.a.</div>
+        </div>
+        <div class="account-row">
+          <div class="acc-icon current">🏢</div>
+          <div class="acc-info">
+            <div class="acc-name">Current Account</div>
+            <div class="acc-desc">For businesses & freelancers</div>
+          </div>
+          <div class="acc-rate">Free</div>
+        </div>
+        <div class="account-row">
+          <div class="acc-icon fixed">🔒</div>
+          <div class="acc-info">
+            <div class="acc-name">Fixed Deposit</div>
+            <div class="acc-desc">Guaranteed returns, 7–365 days</div>
+          </div>
+          <div class="acc-rate">8.2% p.a.</div>
+        </div>
+        <div class="account-row">
+          <div class="acc-icon loan">💰</div>
+          <div class="acc-info">
+            <div class="acc-name">Personal Loan</div>
+            <div class="acc-desc">Instant approval, 5 min disbursal</div>
+          </div>
+          <div class="acc-rate">10.5% p.a.</div>
+        </div>
+      </div>
+
+      <div class="accounts-text">
+        <div class="section-tag">Accounts & Products</div>
+        <h2 class="section-title">One bank for every financial chapter</h2>
+        <p class="section-sub">Whether you're a student, freelancer, or running a business — we have an account designed around your needs.</p>
+        <ul>
+          <li><span class="check">✓</span><span>Open an account in under 3 minutes with just your Aadhaar & PAN</span></li>
+          <li><span class="check">✓</span><span>No minimum balance on savings accounts</span></li>
+          <li><span class="check">✓</span><span>DICGC insured up to ₹5 lakh</span></li>
+          <li><span class="check">✓</span><span>Free virtual debit card issued instantly on signup</span></li>
+          <li><span class="check">✓</span><span>Joint accounts and nominee management from the app</span></li>
+        </ul>
+        <a href="#" class="btn-hero" style="margin-top:2rem;display:inline-block;" onclick="openSignupModal(event)">Compare Accounts</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECURITY -->
+<section id="security">
+  <div class="container">
+    <div style="text-align:center">
+      <div class="section-tag" style="color:var(--teal-lt)">Bank-grade protection</div>
+      <h2 class="section-title" style="margin-bottom: 1rem;">Your money is always safe</h2>
+      <p class="section-sub" style="margin-bottom: 3rem;">Military-grade encryption, multi-factor authentication, and zero-liability guarantees for fraud.</p>
+    </div>
+
+    <div class="security-grid">
+      <div class="security-card">
+        <div class="security-icon">🔐</div>
+        <h3>End-to-End Encryption</h3>
+        <p>All data encrypted with AES-256 standard, same tech used by banks and governments worldwide.</p>
+      </div>
+      <div class="security-card">
+        <div class="security-icon">📱</div>
+        <h3>Multi-Factor Auth</h3>
+        <p>Biometric login, OTP verification, and device recognition to keep your account protected.</p>
+      </div>
+      <div class="security-card">
+        <div class="security-icon">🛡️</div>
+        <h3>Fraud Protection</h3>
+        <p>AI-powered monitoring detects suspicious activity. You're 100% protected against fraud.</p>
+      </div>
+      <div class="security-card">
+        <div class="security-icon">✓</div>
+        <h3>DICGC Insured</h3>
+        <p>Your deposits are insured up to ₹5 lakh by the Deposit Insurance & Credit Guarantee Corporation.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <h4>About</h4>
+        <p style="font-size:0.9rem;color:var(--muted);max-width:350px;margin-top:0.5rem;">NovaBanc is reimagining banking with technology-first solutions that prioritize simplicity, security, and financial freedom.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul style="list-style:none;">
+          <li><a href="#" style="font-size:0.9rem;color:var(--muted);text-decoration:none;">Accounts</a></li>
+          <li><a href="#" style="font-size:0.9rem;color:var(--muted);text-decoration:none;">Cards</a></li>
+          <li><a href="#" style="font-size:0.9rem;color:var(--muted);text-decoration:none;">Loans</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul style="list-style:none;">
+          <li><a href="#" style="font-size:0.9rem;color:var(--muted);text-decoration:none;">Blog</a></li>
+          <li><a href="#" style="font-size:0.9rem;color:var(--muted);text-decoration:none;">Security</a></li>
+          <li><a href="#" style="font-size:0.9rem;color:var(--muted);text-decoration:none;">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 NovaBanc. All rights reserved.</p>
+      <div style="display:flex;gap:2rem;">
+        <a href="#" style="font-size:0.9rem;color:var(--muted);text-decoration:none;">Privacy</a>
+        <a href="#" style="font-size:0.9rem;color:var(--muted);text-decoration:none;">Terms</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</div>
+
+<!-- LOGIN MODAL -->
+<div id="loginModal" class="modal" style="display: none;">
+  <div class="modal-content" style="max-width: 400px;">
+    <div class="modal-header">
+      <h2>Welcome back</h2>
+      <button class="close-btn" onclick="closeLoginModal()">&times;</button>
+    </div>
+    <form onsubmit="handleLogin(event)">
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" id="loginEmail" placeholder="you@example.com" required>
+      </div>
+      <div class="form-group">
+        <label>Password</label>
+        <input type="password" id="loginPassword" placeholder="••••••••" required>
+      </div>
+      <button type="submit" class="btn-form-primary">Log In</button>
+      <p style="text-align:center;margin-top:1rem;font-size:0.9rem;color:var(--muted);">
+        Don't have an account? <a href="#" onclick="switchToSignup(event)" style="color:var(--teal);text-decoration:none;font-weight:600;">Sign up</a>
+      </p>
+    </form>
+  </div>
+</div>
+
+<!-- SIGNUP MODAL -->
+<div id="signupModal" class="modal" style="display: none;">
+  <div class="modal-content modal-large">
+    <div class="modal-header">
+      <h2>Create your NovaBanc account</h2>
+      <button class="close-btn" onclick="closeSignupModal()">&times;</button>
+    </div>
+    <form onsubmit="handleSignup(event)">
+      <div class="form-row">
+        <div class="form-group">
+          <label>Full Name</label>
+          <input type="text" id="signupName" placeholder="John Doe" required>
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" id="signupEmail" placeholder="you@example.com" required>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>Phone Number</label>
+          <input type="tel" id="signupPhone" placeholder="+91 98765 43210" required>
+        </div>
+        <div class="form-group">
+          <label>Date of Birth</label>
+          <input type="date" id="signupDOB" required>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>Aadhaar Number</label>
+          <input type="text" id="signupAadhaar" placeholder="1234 5678 9012" required>
+        </div>
+        <div class="form-group">
+          <label>PAN Number</label>
+          <input type="text" id="signupPAN" placeholder="AAAPA5055K" required>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Create Password</label>
+        <input type="password" id="signupPassword" placeholder="••••••••" required>
+      </div>
+
+      <button type="submit" class="btn-form-primary">Create Account</button>
+      <p style="text-align:center;margin-top:1rem;font-size:0.9rem;color:var(--muted);">
+        Already have an account? <a href="#" onclick="switchToLogin(event)" style="color:var(--teal);text-decoration:none;font-weight:600;">Log in</a>
+      </p>
+    </form>
+  </div>
+</div>
+
+<!-- EDIT PROFILE MODAL -->
+<div id="editProfileModal" class="modal" style="display: none;">
+  <div class="modal-content" style="max-width: 420px;">
+    <div class="modal-header">
+      <h2>Edit Profile</h2>
+      <button class="close-btn" onclick="closeEditProfile()">&times;</button>
+    </div>
+    <form onsubmit="handleEditProfile(event)">
+      <div class="form-group">
+        <label>Full Name</label>
+        <input type="text" id="editName" placeholder="John Doe" required>
+      </div>
+      <div class="form-group">
+        <label>Phone Number</label>
+        <input type="tel" id="editPhone" placeholder="+91 98765 43210" required>
+      </div>
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" id="editEmail2" disabled style="opacity:0.6;cursor:not-allowed;">
+        <p class="label-desc" style="margin-top:0.4rem;">Email can be changed from Settings → Security.</p>
+      </div>
+      <button type="submit" class="btn-form-primary">Save Changes</button>
+    </form>
+  </div>
+</div>
+
+<!-- EDIT FIELD MODAL (used for Settings: email / phone / password) -->
+<div id="editFieldModal" class="modal" style="display: none;">
+  <div class="modal-content" style="max-width: 400px;">
+    <div class="modal-header">
+      <h2 id="editFieldTitle">Update Field</h2>
+      <button class="close-btn" onclick="closeEditField()">&times;</button>
+    </div>
+    <form onsubmit="handleEditField(event)">
+      <div class="form-group">
+        <label id="editFieldLabel">New Value</label>
+        <input id="editFieldInput" required>
+        <p class="label-desc" id="editFieldHint" style="margin-top:0.4rem;"></p>
+      </div>
+      <button type="submit" class="btn-form-primary">Save</button>
+    </form>
+  </div>
+</div>
+
+<!-- BANK APP (shown when logged in) -->
+<div id="bankApp" class="bank-app" style="display: none;">
+
+  <!-- TOP NAV -->
+  <header class="app-header">
+    <div class="header-left">
+      <button class="menu-toggle" onclick="toggleAppMenu()" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="app-logo">Nova<span>Banc</span></div>
+    </div>
+    <div class="header-right">
+      <button class="icon-btn" onclick="openNotifications()" title="Notifications">🔔</button>
+      <button class="icon-btn" onclick="showAppSection('profile')" title="Profile" id="profileBtn">👤</button>
+      <div class="dropdown-menu" id="profileDropdown">
+        <a href="#" onclick="showAppSection('profile'); return false;">View Profile</a>
+        <a href="#" onclick="showAppSection('settings'); return false;">Settings</a>
+        <a href="#" onclick="logout(); return false;" class="danger">Log Out</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="app-container">
+    <!-- SIDEBAR -->
+    <aside class="app-sidebar" id="appSidebar">
+      <nav class="app-nav">
+        <a href="#" class="nav-item active" onclick="showAppSection('dashboard', event)">
+          <span class="nav-icon">📊</span>
+          <span>Dashboard</span>
+        </a>
+        <a href="#" class="nav-item" onclick="showAppSection('accounts', event)">
+          <span class="nav-icon">💼</span>
+          <span>Accounts</span>
+        </a>
+        <a href="#" class="nav-item" onclick="showAppSection('cards', event)">
+          <span class="nav-icon">💳</span>
+          <span>Cards</span>
+        </a>
+        <a href="#" class="nav-item" onclick="showAppSection('transfer', event)">
+          <span class="nav-icon">💸</span>
+          <span>Transfer</span>
+        </a>
+        <a href="#" class="nav-item" onclick="showAppSection('bills', event)">
+          <span class="nav-icon">📄</span>
+          <span>Pay Bills</span>
+        </a>
+        <a href="#" class="nav-item" onclick="showAppSection('loans', event)">
+          <span class="nav-icon">💰</span>
+          <span>Loans</span>
+        </a>
+        <a href="#" class="nav-item" onclick="showAppSection('profile', event)">
+          <span class="nav-icon">👤</span>
+          <span>Profile</span>
+        </a>
+      </nav>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="app-main">
+
+      <!-- DASHBOARD SECTION -->
+      <div id="dashboard-section" class="app-section active">
+        <div class="section-header">
+          <div>
+            <h1>Welcome back, <span id="userNameDisplay">User</span>! 👋</h1>
+            <p class="section-subtitle">Here's your financial overview</p>
+          </div>
+        </div>
+
+        <div class="dashboard-grid">
+          <div class="balance-card">
+            <div class="balance-card-header">
+              <span>Total Balance</span>
+              <span class="balance-icon">💰</span>
+            </div>
+            <div class="balance-card-amount" id="totalBalance">₹1,84,320</div>
+            <div class="balance-card-footer">
+              <span class="success">↑ +₹4,210 this month</span>
+            </div>
+          </div>
+
+          <div class="quick-action">
+            <h3>Quick Actions</h3>
+            <div class="action-buttons">
+              <button class="action-btn" onclick="showAppSection('transfer')">
+                <span class="action-icon">💸</span>
+                <span>Transfer</span>
+              </button>
+              <button class="action-btn" onclick="showAppSection('bills')">
+                <span class="action-icon">📄</span>
+                <span>Pay Bill</span>
+              </button>
+              <button class="action-btn" onclick="showAppSection('cards')">
+                <span class="action-icon">💳</span>
+                <span>Cards</span>
+              </button>
+              <button class="action-btn" onclick="showAppSection('loans')">
+                <span class="action-icon">💰</span>
+                <span>Loans</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="recent-transactions">
+          <h3>Recent Transactions</h3>
+          <div id="transactionsList" class="transactions-list">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- PROFILE SECTION -->
+      <div id="profile-section" class="app-section">
+        <div class="section-header">
+          <h1>My Profile</h1>
+        </div>
+
+        <div class="profile-container">
+          <div class="profile-card">
+            <div class="profile-header">
+              <div class="profile-avatar-wrap">
+                <div class="profile-avatar" id="profileAvatarEl">👤</div>
+                <button class="profile-photo-btn" onclick="triggerProfilePhotoUpload()" title="Change profile photo">📷</button>
+                <input type="file" id="profilePhotoInput" accept="image/*" style="display:none;" onchange="handleProfilePhotoChange(this)">
+              </div>
+              <div class="profile-name-section">
+                <h2 id="profileName">John Doe</h2>
+                <p class="profile-subtitle" id="profileEmail">john@example.com</p>
+              </div>
+            </div>
+
+            <div class="profile-section">
+              <h3>Personal Information</h3>
+              <div class="profile-grid">
+                <div class="profile-item">
+                  <span class="profile-label">Full Name</span>
+                  <span class="profile-value" id="profileFullName">John Doe</span>
+                </div>
+                <div class="profile-item">
+                  <span class="profile-label">Email Address</span>
+                  <span class="profile-value" id="profileEmailValue">john@example.com</span>
+                </div>
+                <div class="profile-item">
+                  <span class="profile-label">Phone Number</span>
+                  <span class="profile-value" id="profilePhone">+91 98765 43210</span>
+                </div>
+                <div class="profile-item">
+                  <span class="profile-label">Date of Birth</span>
+                  <span class="profile-value" id="profileDOB">01/01/1990</span>
+                </div>
+                <div class="profile-item">
+                  <span class="profile-label">Aadhaar Number</span>
+                  <span class="profile-value" id="profileAadhaar">1234 •••• ••••</span>
+                </div>
+                <div class="profile-item">
+                  <span class="profile-label">PAN Number</span>
+                  <span class="profile-value" id="profilePAN">AAAPA5055K</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="profile-section">
+              <h3>Account Overview</h3>
+              <div class="profile-overview-grid">
+                <div class="overview-item">
+                  <span class="overview-label">Active Accounts</span>
+                  <span class="overview-value" id="profileAccountCount">1</span>
+                </div>
+                <div class="overview-item">
+                  <span class="overview-label">Active Cards</span>
+                  <span class="overview-value" id="profileCardCount">2</span>
+                </div>
+                <div class="overview-item">
+                  <span class="overview-label">Active Loans</span>
+                  <span class="overview-value" id="profileLoanCount">0</span>
+                </div>
+                <div class="overview-item">
+                  <span class="overview-label">Member Since</span>
+                  <span class="overview-value">2024</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="profile-actions">
+              <button class="btn-small" onclick="openEditProfile()">✏️ Edit Profile</button>
+              <button class="btn-small" onclick="showAppSection('settings')">⚙️ Go to Settings</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ACCOUNTS SECTION -->
+      <div id="accounts-section" class="app-section">
+        <div class="section-header">
+          <h1>My Accounts</h1>
+          <button class="btn-small" onclick="showAppSection('openAccount')">+ Open Account</button>
+        </div>
+
+        <div id="accountsList" class="accounts-list">
+          <!-- Populated by JS -->
+        </div>
+
+        <div style="margin-top:3rem;padding-top:2rem;border-top:1px solid var(--border);">
+          <h3>Open a New Account</h3>
+          <div class="form-container" style="max-width:600px;">
+            <form onsubmit="handleOpenAccount(event)">
+              <div class="form-group">
+                <label>Account Holder Name</label>
+                <input type="text" id="accHolderName" placeholder="John Doe" required>
+              </div>
+
+              <div class="form-group">
+                <label>Account Type</label>
+                <div class="account-type-selector">
+                  <div class="account-option">
+                    <input type="radio" name="accountType" value="savings" id="acc-savings" checked required>
+                    <label for="acc-savings" class="option-card">
+                      <strong>🪴 Savings</strong>
+                      <p>7.5% p.a.</p>
+                    </label>
+                  </div>
+                  <div class="account-option">
+                    <input type="radio" name="accountType" value="current" id="acc-current" required>
+                    <label for="acc-current" class="option-card">
+                      <strong>🏢 Current</strong>
+                      <p>For Business</p>
+                    </label>
+                  </div>
+                  <div class="account-option">
+                    <input type="radio" name="accountType" value="fixed" id="acc-fixed" required>
+                    <label for="acc-fixed" class="option-card">
+                      <strong>🔒 Fixed</strong>
+                      <p>8.2% p.a.</p>
+                    </label>
+                  </div>
+                </div>
+              </div>
+
+              <button type="submit" class="btn-form-primary">Open Account</button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARDS SECTION -->
+      <div id="cards-section" class="app-section">
+        <div class="section-header">
+          <h1>My Cards</h1>
+          <button class="btn-small" onclick="showAppSection('applyCard')">+ Apply for Card</button>
+        </div>
+
+        <div id="cardsList" class="cards-list">
+          <!-- Populated by JS -->
+        </div>
+
+        <div style="margin-top:3rem;padding-top:2rem;border-top:1px solid var(--border);">
+          <h3>Apply for a New Card</h3>
+          <div class="form-container" style="max-width:600px;">
+            <form onsubmit="handleApplyCard(event)">
+              <div class="form-group">
+                <label>Cardholder Name</label>
+                <input type="text" id="cardHolderName" placeholder="John Doe" required>
+              </div>
+
+              <div class="form-group">
+                <label>Card Type</label>
+                <div class="card-type-selector">
+                  <div class="card-option">
+                    <input type="radio" name="cardType" value="debit" id="card-debit" checked required>
+                    <label for="card-debit" class="option-card">
+                      <strong>💳 Debit</strong>
+                      <p>Instant Issuance</p>
+                    </label>
+                  </div>
+                  <div class="card-option">
+                    <input type="radio" name="cardType" value="credit" id="card-credit" required>
+                    <label for="card-credit" class="option-card">
+                      <strong>💎 Credit</strong>
+                      <p>5% Cashback</p>
+                    </label>
+                  </div>
+                </div>
+              </div>
+
+              <button type="submit" class="btn-form-primary">Apply for Card</button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- TRANSFER SECTION -->
+      <div id="transfer-section" class="app-section">
+        <div class="section-header">
+          <h1>Send Money</h1>
+        </div>
+
+        <div class="form-container">
+          <form onsubmit="handleTransfer(event)">
+            <h3>Transfer Details</h3>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label>From Account</label>
+                <select id="fromAccount" required>
+                  <option>Savings Account (****7403)</option>
+                  <option>Current Account (****4321)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Transfer Method</label>
+                <select id="transferMethod" required>
+                  <option>NEFT (2-4 hours)</option>
+                  <option>RTGS (Real-time)</option>
+                  <option>IMPS (15 minutes)</option>
+                  <option>UPI (Instant)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label>Recipient Name</label>
+                <input type="text" id="recipientName" placeholder="John Smith" required>
+              </div>
+              <div class="form-group">
+                <label>Amount (₹)</label>
+                <input type="number" id="transferAmount" placeholder="5000" min="1" required>
+              </div>
+            </div>
+
+            <button type="submit" class="btn-form-primary">Send Money</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- BILL PAYMENT SECTION -->
+      <div id="bills-section" class="app-section">
+        <div class="section-header">
+          <h1>Pay Bills</h1>
+          <p class="section-subtitle">Pay your utilities, subscriptions, and more instantly</p>
+        </div>
+
+        <div class="bills-grid">
+          <div class="bills-category">
+            <button class="category-btn" onclick="selectBillCategory('electricity')">
+              <span class="category-icon">💡</span>
+              <span>Electricity</span>
+            </button>
+          </div>
+          <div class="bills-category">
+            <button class="category-btn" onclick="selectBillCategory('water')">
+              <span class="category-icon">💧</span>
+              <span>Water</span>
+            </button>
+          </div>
+          <div class="bills-category">
+            <button class="category-btn" onclick="selectBillCategory('broadband')">
+              <span class="category-icon">📡</span>
+              <span>Broadband</span>
+            </button>
+          </div>
+          <div class="bills-category">
+            <button class="category-btn" onclick="selectBillCategory('mobile')">
+              <span class="category-icon">📱</span>
+              <span>Mobile</span>
+            </button>
+          </div>
+          <div class="bills-category">
+            <button class="category-btn" onclick="selectBillCategory('insurance')">
+              <span class="category-icon">🛡️</span>
+              <span>Insurance</span>
+            </button>
+          </div>
+          <div class="bills-category">
+            <button class="category-btn" onclick="selectBillCategory('education')">
+              <span class="category-icon">🎓</span>
+              <span>Education</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="form-container" style="margin-top:2rem;">
+          <form onsubmit="handlePayBill(event)">
+            <h3>Bill Payment Details</h3>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label>Bill Category</label>
+                <select id="billCategory" required>
+                  <option value="">Select Category</option>
+                  <option value="electricity">Electricity</option>
+                  <option value="water">Water</option>
+                  <option value="broadband">Broadband</option>
+                  <option value="mobile">Mobile</option>
+                  <option value="insurance">Insurance</option>
+                  <option value="education">Education</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Service Provider</label>
+                <input type="text" id="billProvider" placeholder="e.g., BSES Yamuna, Airtel, ICICI Insurance" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label>Customer Reference Number</label>
+                <input type="text" id="billRefNumber" placeholder="Bill/Account Number" required>
+              </div>
+              <div class="form-group">
+                <label>Amount (₹)</label>
+                <input type="number" id="billAmount" placeholder="1500" min="1" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label>From Account</label>
+                <select id="billFromAccount" required>
+                  <option>Savings Account (****7403)</option>
+                  <option>Current Account (****4321)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Due Date (Optional)</label>
+                <input type="date" id="billDueDate">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="checkbox-label">
+                <input type="checkbox" id="billReminder" checked>
+                Send me a reminder before the due date
+              </label>
+            </div>
+
+            <button type="submit" class="btn-form-primary">Pay Bill</button>
+          </form>
+        </div>
+
+        <div style="margin-top:3rem;padding-top:2rem;border-top:1px solid var(--border);">
+          <h3>Recent Bill Payments</h3>
+          <div id="billPaymentsList" class="transactions-list">
+            <p style="color:var(--muted);text-align:center;padding:2rem;">No recent bill payments</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- LOANS SECTION -->
+      <div id="loans-section" class="app-section">
+        <div class="section-header">
+          <h1>My Loans</h1>
+          <button class="btn-small" onclick="showAppSection('applyLoan')">+ Apply for Loan</button>
+        </div>
+
+        <div id="loansList" class="loans-list">
+          <!-- Populated by JS -->
+        </div>
+
+        <div style="margin-top:3rem;padding-top:2rem;border-top:1px solid var(--border);">
+          <h3>Apply for a Loan</h3>
+          <div class="form-container">
+            <form onsubmit="handleApplyLoan(event)">
+              <h3>Loan Details</h3>
+              
+              <div class="form-row">
+                <div class="form-group">
+                  <label>Loan Amount Required (₹)</label>
+                  <input type="number" id="loanAmount" placeholder="100,000" min="100000" max="5000000" required>
+                </div>
+                <div class="form-group">
+                  <label>Loan Tenure (Months)</label>
+                  <select id="loanTenure" required>
+                    <option>12 months</option>
+                    <option>24 months</option>
+                    <option>36 months</option>
+                    <option>48 months</option>
+                    <option>60 months</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label>Purpose of Loan</label>
+                  <select id="loanPurpose" required>
+                    <option>Personal</option>
+                    <option>Home Improvement</option>
+                    <option>Vehicle Purchase</option>
+                    <option>Education</option>
+                    <option>Medical Emergency</option>
+                    <option>Business</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label>Employment Type</label>
+                  <select id="loanEmployment" required>
+                    <option>Salaried</option>
+                    <option>Self-Employed</option>
+                    <option>Business</option>
+                    <option>Farmer</option>
+                  </select>
+                </div>
+              </div>
+
+              <button type="submit" class="btn-form-primary">Submit Application</button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- SETTINGS SECTION -->
+      <div id="settings-section" class="app-section">
+        <div class="section-header">
+          <h1>Settings</h1>
+        </div>
+
+        <div class="settings-container">
+          <div class="settings-section">
+            <h3>Profile Settings</h3>
+            <div class="settings-item">
+              <div class="settings-label">
+                <span class="label-text">Email Address</span>
+                <p class="label-desc" id="settingsEmail">your@email.com</p>
+              </div>
+              <button class="btn-small" onclick="openEditField('email')">Edit</button>
+            </div>
+            <div class="settings-item">
+              <div class="settings-label">
+                <span class="label-text">Phone Number</span>
+                <p class="label-desc" id="settingsPhone">+91 98765 43210</p>
+              </div>
+              <button class="btn-small" onclick="openEditField('phone')">Edit</button>
+            </div>
+          </div>
+
+          <div class="settings-section">
+            <h3>Security</h3>
+            <div class="settings-item">
+              <div class="settings-label">
+                <span class="label-text">Password</span>
+                <p class="label-desc">Last changed 3 months ago</p>
+              </div>
+              <button class="btn-small" onclick="openEditField('password')">Change</button>
+            </div>
+            <div class="settings-item">
+              <div class="settings-label">
+                <span class="label-text">Two-Factor Authentication</span>
+                <p class="label-desc">Enabled via OTP</p>
+              </div>
+              <button class="btn-small" onclick="alert('2FA Settings')">Manage</button>
+            </div>
+          </div>
+
+          <div class="settings-section">
+            <h3>Notifications</h3>
+            <div class="settings-toggle">
+              <div class="toggle-item">
+                <span>Transaction Alerts</span>
+                <input type="checkbox" checked>
+              </div>
+              <div class="toggle-item">
+                <span>Promotional Offers</span>
+                <input type="checkbox" checked>
+              </div>
+              <div class="toggle-item">
+                <span>Security Alerts</span>
+                <input type="checkbox" checked>
+              </div>
+            </div>
+          </div>
+
+          <div class="settings-section">
+            <h3>Danger Zone</h3>
+            <button class="btn-danger" onclick="deleteAccount()">Delete Account</button>
+          </div>
+        </div>
+      </div>
+
+    </main>
+  </div>
+</div>
+
+<!-- CHANGE PIN MODAL -->
+<div id="changePinModal" class="modal" style="display:none;">
+  <div class="modal-content" style="max-width:400px;">
+    <div class="modal-header">
+      <h2>Change Card PIN</h2>
+      <button class="close-btn" onclick="closeChangePIN()">&times;</button>
+    </div>
+    <input type="hidden" id="changePinCardIndex">
+
+    <!-- Step 1: verify current PIN -->
+    <div id="pinStep1">
+      <p style="color:var(--muted);font-size:0.9rem;margin-bottom:1.5rem;">Enter your current 4-digit PIN to proceed.</p>
+      <form onsubmit="handleVerifyCurrentPin(event)">
+        <div class="form-group">
+          <label>Current PIN</label>
+          <input type="password" id="currentPinInput" maxlength="4" pattern="\d{4}" placeholder="••••" required inputmode="numeric">
+          <p class="pin-hint">Default PIN is <strong>1234</strong> if you haven't set one.</p>
+        </div>
+        <p class="modal-error" id="pinErrorMsg"></p>
+        <button type="submit" class="btn-form-primary">Verify PIN</button>
+      </form>
+    </div>
+
+    <!-- Step 2: set new PIN -->
+    <div id="pinStep2" style="display:none;">
+      <p style="color:var(--muted);font-size:0.9rem;margin-bottom:1.5rem;">Choose a new 4-digit PIN. Do not use easily guessable numbers like 1234 or 0000.</p>
+      <form onsubmit="handleSetNewPin(event)">
+        <div class="form-group">
+          <label>New PIN</label>
+          <input type="password" id="newPinInput" maxlength="4" pattern="\d{4}" placeholder="••••" required inputmode="numeric">
+        </div>
+        <div class="form-group">
+          <label>Confirm New PIN</label>
+          <input type="password" id="confirmPinInput" maxlength="4" pattern="\d{4}" placeholder="••••" required inputmode="numeric">
+        </div>
+        <p class="modal-error" id="pinErrorMsg2"></p>
+        <button type="submit" class="btn-form-primary">Set New PIN</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- PAY EMI MODAL -->
+<div id="payEmiModal" class="modal" style="display:none;">
+  <div class="modal-content" style="max-width:420px;">
+    <div class="modal-header">
+      <h2>Pay EMI</h2>
+      <button class="close-btn" onclick="closePayEMI()">&times;</button>
+    </div>
+    <input type="hidden" id="payEmiLoanIndex">
+    <div style="background:var(--card-bg);border-radius:10px;padding:1.2rem;margin-bottom:1.5rem;border:1px solid var(--border);">
+      <div style="font-size:0.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.06em;margin-bottom:0.4rem;">Loan</div>
+      <div style="font-weight:600;font-size:1rem;" id="emiLoanTitle">Personal Loan</div>
+      <div style="display:flex;gap:2rem;margin-top:0.8rem;">
+        <div>
+          <div style="font-size:0.75rem;color:var(--muted);">EMI Amount</div>
+          <div style="font-weight:700;font-size:1.15rem;color:var(--teal);" id="emiAmount">₹0</div>
+        </div>
+        <div>
+          <div style="font-size:0.75rem;color:var(--muted);">Outstanding</div>
+          <div style="font-weight:600;font-size:1rem;" id="emiOutstanding">₹0</div>
+        </div>
+      </div>
+    </div>
+    <form onsubmit="handlePayEMI(event)">
+      <div class="form-group">
+        <label>Pay From</label>
+        <select id="emiFromAccount" required></select>
+      </div>
+      <p class="modal-error" id="emiErrorMsg"></p>
+      <button type="submit" class="btn-form-primary">Confirm & Pay EMI</button>
+    </form>
+  </div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
